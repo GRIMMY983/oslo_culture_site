@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кухня — Осло</title><style>
+/* Простой современный стиль */
+:root{
+  --bg:#f6f7fb; --card:#ffffff; --accent:#1f7a8c; --muted:#6b7280;
+  --maxw:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#111;}
+.header{background:linear-gradient(90deg,#fff 0%, #f0fbff 100%); border-bottom:1px solid #e6eef2; position:sticky; top:0; z-index:10;}
+.container{max-width:var(--maxw); margin:0 auto; padding:24px;}
+.nav{display:flex; gap:18px; align-items:center; flex-wrap:wrap;}
+.brand{font-weight:700; color:var(--accent); font-size:20px; text-decoration:none;}
+.nav a{color:#123; text-decoration:none; padding:8px 12px; border-radius:8px;}
+.nav a:hover{background:rgba(31,122,140,0.08); color:var(--accent);}
+.hero{display:flex; gap:24px; align-items:center; padding:40px 0;}
+.hero .intro{flex:1}
+.hero img{width:420px; max-width:40%; border-radius:12px; box-shadow:0 8px 24px rgba(16,24,40,0.06);}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:18px;}
+.card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(16,24,40,0.04);}
+.footer{padding:24px; text-align:center; color:var(--muted); font-size:14px; margin-top:32px;}
+h1,h2{color:#0b2540}
+.small{font-size:14px; color:var(--muted)}
+.banner{width:100%; height:220px; object-fit:cover; border-radius:10px; display:block;}
+</style></head><body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html">Осло: Культура и традиции</a>
+    <nav style="margin-left:12px;">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О городе</a>
+      <a href="festivals.html">Фестивали</a>
+      <a href="music.html">Музыка и театр</a>
+      <a href="food.html">Кухня</a>
+      <a href="museums.html">Музеи</a>
+      <a href="architecture.html">Архитектура</a>
+      <a href="folk_costumes.html">Бунaд</a>
+      <a href="traditions.html">Традиции</a>
+      <a href="gallery.html">Галерея</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <img class="banner" src="images/oslo_cuisine.jpg" alt="Oslo">
+  <h1>Кулинарные традиции</h1>
+  <p>Кухня Осло отражает близость к морю: рыба и морепродукты занимают заметное место в меню. В городе есть и современная гастрономия с ресторанной сценой, представленной в международных гидах.</p>
+  <p class="small">Рынки, например Mathallen, предлагают локальные продукты, деликатесы и уличную еду с национальным колоритом.</p>
+</main>
+</body></html>
